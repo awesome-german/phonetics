@@ -268,3 +268,13 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ---
 
 *This awesome list is maintained by the community. Star this repository to show your support!*
+
+<!-- BEGIN gh-mutual-linking -->
+
+---
+
+### Related projects
+
+- [**kana-transliterator**](https://github.com/html-js/kana-transliterator) — Single-file browser tool that transliterates Japanese kana into Cyrillic (Polivanov), Hepburn, French, and German
+- [**text-to-speech**](https://github.com/didvc/text-to-speech) — 🎤 VoiceFlow - Modern text-to-speech web application with real-time word highlighting, customizable voice settings, and content management. Built…
+<!-- END gh-mutual-linking -->
