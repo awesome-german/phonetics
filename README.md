@@ -247,6 +247,12 @@ Check out the [German-English Dictionary App for Scientifically-Efficient Modern
 - [PHOIBLE](https://phoible.org/) - Database of phonological inventories
 - [Glottolog](https://glottolog.org/) - Comprehensive language catalog
 
+## Disclaimer
+
+This independent, curated list points to third-party resources. None of the projects, publishers, platforms or organizations it links to have affiliated with, sponsored or endorsed it, and all names and trademarks belong to their owners.
+
+Other people run the linked sites, so their content, availability, prices and terms can change at any time. A listing here doesn't guarantee a resource's accuracy, safety or quality, so check each resource's own terms before you use it or pay for anything. Corrections and removal requests are welcome as issues.
+
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
@@ -269,12 +275,20 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 *This awesome list is maintained by the community. Star this repository to show your support!*
 
+## License
+
+The text of this list is licensed under [CC BY 4.0](LICENSE). Linked resources are covered by their own licenses and terms.
+
+Copyright © 2025-2026 Aesthetic Vulpes ([github.com/didvc](https://github.com/didvc)). If you reuse or cite this list, credit Aesthetic Vulpes and link to this repository. Citation metadata is in [CITATION.cff](CITATION.cff).
+
 <!-- BEGIN gh-mutual-linking -->
 
 ---
 
 ### Related projects
 
-- [**kana-transliterator**](https://github.com/html-js/kana-transliterator) — Single-file browser tool that transliterates Japanese kana into Cyrillic (Polivanov), Hepburn, French, and German
-- [**text-to-speech**](https://github.com/didvc/text-to-speech) — 🎤 VoiceFlow - Modern text-to-speech web application with real-time word highlighting, customizable voice settings, and content management. Built…
+- [pronunciation](https://github.com/awesome-german/pronunciation): Guides, phonetic tools, and speaking exercises to achieve clear and natural German pronunciation.
+- [historical-linguistics](https://github.com/awesome-german/historical-linguistics): Resources for studying the evolution of the German language from Old High German to contemporary usage.
+- [speaking](https://github.com/awesome-german/speaking): Resources and methods to improve spoken German, pronunciation, and real-life conversation skills.
+
 <!-- END gh-mutual-linking -->
